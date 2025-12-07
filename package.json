@@ -1,0 +1,43 @@
+{
+  "name": "treejs-city-generator",
+  "version": "0.1.0",
+  "description": "Experimental procedural city generator SDK for TreeJS/Three.js scenes",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "vite",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "treejs",
+    "city",
+    "procedural",
+    "threejs",
+    "sdk"
+  ],
+  "author": "Felipe Marques",
+  "license": "GPL-3.0",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "alea": "^1.0.1",
+    "lil-gui": "^0.21.0",
+    "simplex-noise": "^4.0.3",
+    "stats.js": "^0.17.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/three": "^0.181.0",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.7.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}
